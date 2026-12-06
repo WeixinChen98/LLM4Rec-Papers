@@ -11,7 +11,7 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 
 > Citation counts are from the Semantic Scholar API and tend to run lower than Google Scholar, which indexes a wider set of citing sources. Treat them as a relative ranking signal, not an exact count.
 
-**Last updated:** 2026-12-05 17:24:33 Beijing Time · **Recent preprints:** 549 · **Publications:** 914
+**Last updated:** 2026-12-06 17:04:58 Beijing Time · **Recent preprints:** 549 · **Publications:** 914
 
 ---
 
