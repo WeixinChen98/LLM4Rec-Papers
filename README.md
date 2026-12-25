@@ -11,7 +11,7 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 
 > Citation counts are from the Semantic Scholar API and tend to run lower than Google Scholar, which indexes a wider set of citing sources. Treat them as a relative ranking signal, not an exact count.
 
-**Last updated:** 2026-12-24 15:37:31 Beijing Time · **Recent preprints:** 557 · **Publications:** 934
+**Last updated:** 2026-12-25 15:50:13 Beijing Time · **Recent preprints:** 556 · **Publications:** 935
 
 ---
 
@@ -29,8 +29,10 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 
 ### Semantic ID & Generative Retrieval
 
-<details open><summary><strong>🆕 Recent Preprints (last 12 months) — 150</strong></summary>
+<details open><summary><strong>🆕 Recent Preprints (last 12 months) — 151</strong></summary>
 
+- **[Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation](http://arxiv.org/abs/2612.41137v1)** — Fengshi Zhang, Cong Xu, Xiyan Ding, et al. · 2026-12-24
+- **[Generalizable Generative Recommendation with Relationship-Aware Code Indices](http://arxiv.org/abs/2612.40566v1)** — Jujia Zhao, Xinyu Lin, Suzan Verberne, et al. · 2026-12-24
 - **[Scale-aware Identifiers for Generative Recommendation](http://arxiv.org/abs/2612.36146v1)** — Peiyao Xiao, Juan Zha, Zheng Li, et al. · 2026-12-22
 - **[Exploiting Complementary Item Information for Generative Recommendation](http://arxiv.org/abs/2612.35385v1)** — Zhongjin Zhang, Cong Fu, Jiazhi Xia · 2026-12-21
 - **[Preference Optimization for LLM-Native Music Recommendation](http://arxiv.org/abs/2612.34227v1)** — Yihan Wu, Longfei Yun, Zhuosheng Liu, et al. · 2026-12-21
@@ -39,7 +41,7 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 - **[Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer](http://arxiv.org/abs/2612.29601v1)** — Yuxi Huang, Silin Zhou, Chenhao Wang, et al. · 2026-12-17
 - **[Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective](http://arxiv.org/abs/2612.28748v1)** — Yu Wang, Yonghui Yang, Le Wu, et al. · 2026-12-17
 - **[Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations](http://arxiv.org/abs/2612.27628v1)** — Wenhan Gao, Sourabh Kulkarni, Shubhanshu Mishra, et al. · 2026-12-16
-- **[Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation](http://arxiv.org/abs/2612.21865v1)** — Yuhao Ke, Hongsen Chen, Jingye Li, et al. · 2026-12-14
+- **[TMGRec: Unifying Transition Pattern Memorization and Generalization in Generative Recommendation](http://arxiv.org/abs/2612.21865v1)** — Yuhao Ke, Hongsen Chen, Jingye Li, et al. · 2026-12-14
 - **[Factorizing Sequences for Generative Recommendation](http://arxiv.org/abs/2612.17611v1)** — Ahmad Bin Rabiah, Xiangyi Chen, Julian McAuley · 2026-12-10
 - **[PAT: Popularity-Aware Tokenization for Generative Recommendation](http://arxiv.org/abs/2612.08742v1)** — Yue Pan, Weiqin Yang, Bohao Wang, et al. · 2026-12-05
 - **[BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation](http://arxiv.org/abs/2612.01761v1)** — Yang Cao, Wei Zhang · 2026-12-01
@@ -180,7 +182,6 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 - **[FusID: Modality-Fused Semantic IDs for Generative Music Recommendation](http://arxiv.org/abs/2601.08764v1)** — Haven Kim, Yupeng Hou, Julian McAuley · 2026-01-13 · 📈 8 citations
 - **[PROMISE: Process Reward Models Unlock Test-Time Scaling Laws in Generative Recommendations](http://arxiv.org/abs/2601.04674v1)** — Chengcheng Guo, Kuo Cai, Yu Zhou, et al. · 2026-01-08 · 📈 10 citations
 - **[HiGR: Industrial-Scale Hierarchical Generative Slate Recommendation Framework in Tencent](http://arxiv.org/abs/2512.24787v5)** — Yunsheng Pang, Zijian Liu, Yudong Li, et al. · 2025-12-31 · 📈 7 citations
-- **[CEMG: Collaborative-Enhanced Multimodal Generative Recommendation](http://arxiv.org/abs/2512.21543v1)** — Yuzhen Lin, Hongyi Chen, Xuanjing Chen, et al. · 2025-12-25 · 📈 2 citations
 
 </details>
 
@@ -998,7 +999,7 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 
 ### Explainability & Reasoning
 
-<details open><summary><strong>🆕 Recent Preprints (last 12 months) — 74</strong></summary>
+<details open><summary><strong>🆕 Recent Preprints (last 12 months) — 73</strong></summary>
 
 - **[DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation](http://arxiv.org/abs/2612.34193v1)** — Zesheng Li, Yudian Wang, Chengchang Pan, et al. · 2026-12-21
 - **[SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation](http://arxiv.org/abs/2612.30909v1)** — Yuxiang Li, Yixin Song, Dazhong Shen, et al. · 2026-12-18
@@ -1073,7 +1074,6 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 - **[Towards Sample-Efficient and Stable Reinforcement Learning for LLM-based Recommendation](http://arxiv.org/abs/2602.00632v1)** — Hongxun Ding, Keqin Bao, Jizhi Zhang, et al. · 2026-01-31 · 📈 2 citations
 - **[Enhancing LLM-based Recommendation with Preference Hint Discovery from Knowledge Graph](http://arxiv.org/abs/2601.18096v1)** — Yuting Zhang, Ziliang Pei, Chao Wang, et al. · 2026-01-26 · 📈 1 citation
 - **[Parallel Latent Reasoning for Sequential Recommendation](http://arxiv.org/abs/2601.03153v1)** — Jiakai Tang, Xu Chen, Wen Chen, et al. · 2026-01-06 · 📈 16 citations
-- **[Selective LLM-Guided Regularization for Enhancing Recommendation Models](http://arxiv.org/abs/2512.21526v1)** — Shanglin Yang, Zhan Shi · 2025-12-25 · 📈 1 citation
 
 </details>
 
@@ -1496,7 +1496,7 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 
 ### User Profiling & Personalization
 
-<details open><summary><strong>🆕 Recent Preprints (last 12 months) — 15</strong></summary>
+<details open><summary><strong>🆕 Recent Preprints (last 12 months) — 14</strong></summary>
 
 - **[From Sessions to Serving: Integrating LLM-Based Embeddings into Retrieval for Production Content Recommendation](http://arxiv.org/abs/2611.26096v1)** — Zhixiong Hu, Meng Li, Maggie Zhang, et al. · 2026-11-19
 - **[KVUse: Reusable-KV User Memory for Efficient LLM Recommenders](http://arxiv.org/abs/2611.21920v1)** — Xin Guo, Qiang Zhang, Xiang Zhou, et al. · 2026-11-16
@@ -1508,7 +1508,6 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 - **[LLM Detection as an Intervention: Downstream Impact under Strategic User Behavior](http://arxiv.org/abs/2607.19300v1)** — Meena Jagadeesan, Tatsunori Hashimoto, Jon Kleinberg · 2026-07-21
 - **[Federated User Behavior Modeling for Privacy-Preserving LLM Recommendation](http://arxiv.org/abs/2604.14833v1)** — Hongyun Yang, Shicheng Wang, Xinhua Wang, et al. · 2026-04-16
 - **[Leveraging LLMs and Heterogeneous Knowledge Graphs for Persona-Driven Session-Based Recommendation](http://arxiv.org/abs/2604.06928v2)** — Muskan Gupta, Suraj Thapa, Jyotsana Khatri · 2026-04-08
-- **[Fusion and Alignment Enhancement with Large Language Models for Tail-item Sequential Recommendation](http://arxiv.org/abs/2604.03688v1)** — Zhifu Wei, Yizhou Dang, Guibing Guo, et al. · 2026-04-04 · 📈 1 citation
 - **[Beyong Tokens: Item-aware Attention for LLM-based Recommendation](http://arxiv.org/abs/2603.19693v2)** — Xiaokun Zhang, Bowei He, Jiamin Chen, et al. · 2026-03-20 · 📈 2 citations
 - **[VLM4Rec: Multimodal Semantic Representation for Recommendation with Large Vision-Language Models](http://arxiv.org/abs/2603.12625v1)** — Ty Valencia, Burak Barlas, Varun Singhal, et al. · 2026-03-13
 - **[LLM-Enhanced Reinforcement Learning for Long-Term User Satisfaction in Interactive Recommendation](http://arxiv.org/abs/2601.19585v2)** — Chongjun Xia, Yanchun Peng, Xianzhi Wang · 2026-01-27 · 📈 2 citations
@@ -1516,7 +1515,7 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 
 </details>
 
-<details open><summary><strong>📗 Publications — 50</strong></summary>
+<details open><summary><strong>📗 Publications — 51</strong></summary>
 
 - **[ReLLa: Retrieval-enhanced Large Language Models for Lifelong Sequential Behavior Comprehension in Recommendation](http://arxiv.org/abs/2308.11131)** — Jianghao Lin, Shan Rong, Chenxu Zhu, et al. · WWW 2023 · 📈 216 citations
 - **[ONCE: Boosting Content-based Recommendation with Both Open- and Closed-source Large Language Models](http://arxiv.org/abs/2305.06566)** — Qijiong Liu, Nuo Chen, Tetsuya Sakai, et al. · WSDM 2023 · 📈 170 citations
@@ -1541,6 +1540,7 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 - **[TRACER: Balancing Stability-Plasticity-Cognitivity Trilemma for LLM Enhanced Continual Recommendation](http://arxiv.org/abs/2608.16075v2)** — WooJoo Kim, HyunSik Yoo, JunYoung Kim, et al. · CIKM 2026 · 📈 1 citation
 - **[L2Rec: Towards Dual-View Understanding of LLMs for Personalized Recommendation](http://arxiv.org/abs/2605.26717v1)** — Pingjun Pan, Tingting Zhou, Peiyao Lu, et al. · SIGIR 2026 · 📈 1 citation
 - **[SEAR: LLM-Powered Sequential Recommendation via Fusion of Collaborative, Semantic, and Rating Information](https://www.semanticscholar.org/paper/6682e03e67594b45b9be353ae7dae6cae5967e86)** — Wei Guan, Jian Cao, Qi-Qi Cai, et al. · WWW 2026 · 📈 1 citation
+- **[Fusion and Alignment Enhancement with Large Language Models for Tail-item Sequential Recommendation](http://arxiv.org/abs/2604.03688v1)** — Zhifu Wei, Yizhou Dang, Guibing Guo, et al. · SIGIR 2026 · 📈 1 citation
 - **[CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation](http://arxiv.org/abs/2611.40811v1)** — Daewon Gwak, Jaehyun Park, Hanvit Lee, et al. · WSDM 2026
 - **[OptST: Optimizing Semantic Tokenization for LLM-Enhanced Recommendation](http://arxiv.org/abs/2611.07523v1)** — Hanchong Chen, Jie Liu, Fuyuan Lyu, et al. · WSDM 2026
 - **[Reading the Mood: Emotion-Guided Book-to-Music Recommendation via CGANs and LLMs](http://arxiv.org/abs/2610.06703v1)** — Manousos Linardakis, Georgios Alexandridis · 9 pages, 5 figures, 5 tables. Accepted at SENTIRE 2026 (ICDM 2026 Workshops)
