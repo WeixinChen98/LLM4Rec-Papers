@@ -11,7 +11,7 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 
 > Citation counts are from the Semantic Scholar API and tend to run lower than Google Scholar, which indexes a wider set of citing sources. Treat them as a relative ranking signal, not an exact count.
 
-**Last updated:** 2026-12-30 16:09:30 Beijing Time · **Recent preprints:** 557 · **Publications:** 937
+**Last updated:** 2026-12-31 16:11:28 Beijing Time · **Recent preprints:** 556 · **Publications:** 937
 
 ---
 
@@ -29,8 +29,9 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 
 ### Semantic ID & Generative Retrieval
 
-<details open><summary><strong>🆕 Recent Preprints (last 12 months) — 153</strong></summary>
+<details open><summary><strong>🆕 Recent Preprints (last 12 months) — 154</strong></summary>
 
+- **[Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation](http://arxiv.org/abs/2612.48268v1)** — Siran Chen, Songming Zhang, Yunqi Mi, et al. · 2026-12-30
 - **[Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation](http://arxiv.org/abs/2612.44000v1)** — Jie Li, Dudu Luo, Jiayang Niu, et al. · 2026-12-27
 - **[DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation](http://arxiv.org/abs/2612.42339v1)** — Rishabh Misra · 2026-12-25
 - **[Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation](http://arxiv.org/abs/2612.41137v1)** — Fengshi Zhang, Cong Xu, Xiyan Ding, et al. · 2026-12-24
@@ -625,7 +626,7 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 
 ### Recommender-oriented
 
-<details open><summary><strong>🆕 Recent Preprints (last 12 months) — 60</strong></summary>
+<details open><summary><strong>🆕 Recent Preprints (last 12 months) — 58</strong></summary>
 
 - **[Marketing to Shopping Agents: When More Recommendations Lead to Fewer Authorised Orders](http://arxiv.org/abs/2612.34869v1)** — Mohammad Amin Abbasi, Farnaz Sadat Mirnezami · 2026-12-21
 - **[MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents](http://arxiv.org/abs/2612.34311v1)** — Ziyi Ni, Wangzi Yao, Zhiyu Pan, et al. · 2026-12-21
@@ -685,8 +686,6 @@ It covers arXiv plus NeurIPS / ICLR / ICML / WWW / KDD / SIGIR / RecSys / CIKM /
 - **[AgenticTagger: Structured Item Representation for Recommendation with LLM Agents](http://arxiv.org/abs/2602.05945v2)** — Zhouhang Xie, Bo Peng, Zhankui He, et al. · 2026-02-05 · 📈 5 citations
 - **[Less is More: Benchmarking LLM Based Recommendation Agents](http://arxiv.org/abs/2601.20316v1)** — Kargi Chauhan, Mahalakshmi Venkateswarlu · 2026-01-28 · 📈 1 citation
 - **[PCN-Rec: Agentic Proof-Carrying Negotiation for Reliable Governance-Constrained Recommendation](http://arxiv.org/abs/2601.09771v1)** — Aradhya Dixit, Shreem Dixit · 2026-01-14 · 📈 1 citation
-- **[MaRCA: Multi-Agent Reinforcement Learning for Dynamic Computation Allocation in Large-Scale Recommender Systems](http://arxiv.org/abs/2512.24325v1)** — Wan Jiang, Xinyi Zang, Yudong Zhao, et al. · 2025-12-30 · 📈 1 citation
-- **[CogRec: A Cognitive Recommender Agent Fusing Large Language Models and Soar for Explainable Recommendation](http://arxiv.org/abs/2512.24113v1)** — Jiaxin Hu, Tao Wang, Bingsan Yang, et al. · 2025-12-30 · 📈 1 citation
 
 </details>
 
